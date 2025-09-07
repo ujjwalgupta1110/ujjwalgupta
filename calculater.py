@@ -1,4 +1,4 @@
-#project
+#program to make a simple calculator
 #a simple caalculater program
 def add(a,b):
     return a+b
